@@ -1,0 +1,34 @@
+# V.E.D.A.S. Configuration Settings
+# Camera and model parameters for edge deployment
+
+camera:
+  resolution_width: 640
+  resolution_height: 480
+  fps: 30
+  calibration_file: "data/calibration/camera_matrix.npy"
+
+yolo:
+  model_path: "models/weights/best.pt"
+  engine_path: "models/weights/best.engine"
+  confidence_threshold: 0.5
+  iou_threshold: 0.45
+  max_detections: 100
+
+optical_flow:
+  lk_window_size: 21
+  max_pyramid_level: 3
+  max_corners: 150
+  quality_level: 0.01
+  min_distance: 15
+  min_tracking_points: 5
+  replenish_threshold: 50
+
+tracking:
+  max_age: 30
+  min_hits: 3
+  iou_threshold: 0.3
+
+deployment:
+  target_hardware: "jetson_nano"  # jetson_nano, jetson_orin, raspberry_pi_5
+  max_power_watts: 15
+  target_fps: 25

@@ -1,0 +1,28 @@
+# V.E.D.A.S. Project Dependencies
+# Visual Edge-computing Drone for Autonomous Surveillance
+
+# Computer Vision & Deep Learning
+opencv-python==4.8.0.76
+numpy==1.24.3
+torch==2.0.1
+torchvision==0.15.2
+ultralytics==8.0.180
+
+# Configuration Management
+PyYAML==6.0
+
+# Utilities
+Pillow==10.0.0
+scipy==1.11.2
+scikit-image==0.21.0
+
+# Visualization (Optional - for Streamlit dashboard)
+streamlit==1.27.1
+matplotlib==3.7.2
+
+# Performance Monitoring
+psutil==5.9.5
+
+# Optional: TensorRT (for Jetson deployment)
+# tensorrt>=8.6.1
+# pycuda>=2022.2.2
