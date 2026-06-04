@@ -204,7 +204,7 @@ This project is part of the VEDAS major project initiative. All contributions sh
 
 ## License
 
-**V.E.D.A.S.** is developed for defense research and applications. Unauthorized distribution or use is prohibited.
+**V.E.D.A.S.** is developed for defense research and applications purposes. Unauthorized distribution or use is prohibited.
 
 ---
 
